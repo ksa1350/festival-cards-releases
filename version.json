@@ -1,18 +1,18 @@
 {
-    "exeUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.1.0/FestivalCards.exe",
+    "exeUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.2.0/FestivalCards.exe",
     "exeSha256":  "0cbddcafa43daa9236662efb390b6d679f51d10c2e1ba55335098247cb7296d3",
     "releasedAt":  "2026-12-24",
     "previous":  {
-                     "exeSha256":  "",
-                     "versionName":  "3.0.0",
-                     "sha256":  "0fbc1aae0f339d78d52bc973d49ff41e3bd072ebf47e8ae66353b07982f30d27",
-                     "versionCode":  4,
-                     "exeUrl":  "",
-                     "apkUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.0.0/FestivalCards.apk"
+                     "exeSha256":  "0cbddcafa43daa9236662efb390b6d679f51d10c2e1ba55335098247cb7296d3",
+                     "versionName":  "3.1.0",
+                     "sha256":  "ff59659b390c0a5db8213d9e09cf811ceb925cd3775426bd2d220a55065acdcf",
+                     "versionCode":  5,
+                     "exeUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.1.0/FestivalCards.exe",
+                     "apkUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.1.0/FestivalCards.apk"
                  },
-    "notes":  "الإصدار الاحترافي v3.1.0: تطبيق سطح مكتب ويندوز FestivalCards.exe مع تحديث ذاتي، مزامنة ثنائية حقيقية بين أندرويد والسيرفر و Firebase sh7-ksa، توقيع وإصدار العقود PDF، فواتير ضريبية ZATCA PDF، رابط كشف حساب حي للمستأجر، رادار المتأخرين عن اليومية، ومخططات الأداء.",
-    "apkUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.1.0/FestivalCards.apk",
-    "sha256":  "ff59659b390c0a5db8213d9e09cf811ceb925cd3775426bd2d220a55065acdcf",
-    "versionName":  "3.1.0",
-    "versionCode":  5
+    "notes":  "الإصدار الميداني v3.2.0 (جاهز لمعرض جدة سوبر دوم وقاعة جدة): حسابات موظفين معزولة لكل فعالية، تقرير تفصيلي يظهر كل تاريخ دفع والمبلغ المدفوع والرصيد المتبقي، قفل تعديل بيانات الفعالية من التطبيق (حصرياً من الموقع)، استرجاع شريط الأزرار السفلي المفضّل، ربط Firebase sh7-ksa + Analytics، واجتياز اختبار 30 مستخدماً متزامناً.",
+    "apkUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.2.0/FestivalCards.apk",
+    "sha256":  "1fd5792ba5713b2912dd5a05afb75e18a00637579664f874d6ef6d5c9226931a",
+    "versionName":  "3.2.0",
+    "versionCode":  6
 }
