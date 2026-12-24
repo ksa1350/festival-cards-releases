@@ -1,0 +1,14 @@
+{
+    "notes":  "الإصدار المؤسسي v3.0.0: دعم المعارض المتعددة، تقارير PDF ملخصة وتفصيلية مع إرسال مباشر للواتساب والطباعة، خريطة الأجنحة، المصاريف وتنبيهات الميزانية، المهام الميدانية، ربط Firebase sh7-ksa، ونظام التحديث والرجوع للإصدار السابق.",
+    "versionName":  "3.0.0",
+    "releasedAt":  "2026-12-24",
+    "sha256":  "aa4ed169904fbcc8289b78272d67af5f9ffe4bd7fa16a3973a1a8aa66c262179",
+    "versionCode":  4,
+    "previous":  {
+                     "apkUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v2.2.0/FestivalCards-v2.2.0.apk",
+                     "sha256":  "51ba89033a6c820682ad87f484b5c53b3619a4cd63c4d43445f73fbf50140289",
+                     "versionCode":  3,
+                     "versionName":  "2.2.0"
+                 },
+    "apkUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.0.0/FestivalCards.apk"
+}
