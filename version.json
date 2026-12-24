@@ -1,19 +1,19 @@
 {
-    "versionCode":  8,
-    "versionName":  "3.4.0",
+    "versionCode":  9,
+    "versionName":  "3.5.0",
     "releasedAt":  "2026-12-24",
     "cloudUrl":  "https://sh7-ksa.web.app",
-    "notes":  "الإصدار v3.4.0: ربط إرسال تقارير PDF مباشرة بسيرفر واتساب الشركة (المناسبات الدولية 192.168.0.13:3300 + سحابة sh7-ksa)، إخفاء إعدادات السيرفر والواتساب من جهاز Sunmi، مزامنة تلقائية فورية عند فتح التطبيق مع حذف البيانات القديمة، وإصلاح عرض وفحص التحديثات بدون تعليق.",
-    "apkUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.4.0/FestivalCards.apk",
-    "sha256":  "92f0b5dba73867c2c08dc02c7c0ef03f2d1633c1f8607611815b053a46705fe5",
-    "exeUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.4.0/FestivalCards.exe",
-    "exeSha256":  "5e412e6dea6f13581010bd450bbe8de39b410312e1b736058546584b863cd87e",
+    "notes":  "الإصدار v3.5.0: تسجيل دخول خاص لكل موظف برقم الجوال وكلمة السر (بدون إظهار قائمة الموظفين)، تبويب مستقل لإدارة الموظفين والصلاحيات التفصيلية وتخصيص المعارض (كل المعارض أو معرض محدد أو عدة معارض)، ومزامنة الحسابات والصلاحيات تلقائياً مع أجهزة Sunmi.",
+    "apkUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.5.0/FestivalCards.apk",
+    "sha256":  "eb1108ef8f99ab421ffce51de6bf0f440860c199c259c79628b9505c14439b48",
+    "exeUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.5.0/FestivalCards.exe",
+    "exeSha256":  "e89887518edf73df33c5485158f85c833b332656485a14b5d8282583174d9a22",
     "previous":  {
-                     "versionCode":  7,
-                     "versionName":  "3.3.0",
-                     "apkUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.3.0/FestivalCards.apk",
-                     "sha256":  "122850a1f207ae68202143547962fd1eadc99bb2beb982dd49ad798bc00f107a",
-                     "exeUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.3.0/FestivalCards.exe",
-                     "exeSha256":  "c333b52d889f23d655ffb7d301ca9e371aef6bb2a16b62b730affb1b57c6725c"
+                     "versionCode":  8,
+                     "versionName":  "3.4.0",
+                     "apkUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.4.0/FestivalCards.apk",
+                     "sha256":  "92f0b5dba73867c2c08dc02c7c0ef03f2d1633c1f8607611815b053a46705fe5",
+                     "exeUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.4.0/FestivalCards.exe",
+                     "exeSha256":  "5e412e6dea6f13581010bd450bbe8de39b410312e1b736058546584b863cd87e"
                  }
 }
