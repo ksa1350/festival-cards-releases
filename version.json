@@ -1,14 +1,18 @@
 {
-    "notes":  "الإصدار المؤسسي v3.0.0: دعم المعارض المتعددة، تقارير PDF ملخصة وتفصيلية مع إرسال مباشر للواتساب والطباعة، خريطة الأجنحة، المصاريف وتنبيهات الميزانية، المهام الميدانية، ربط Firebase sh7-ksa، ونظام التحديث والرجوع للإصدار السابق.",
-    "versionName":  "3.0.0",
+    "exeUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.1.0/FestivalCards.exe",
+    "exeSha256":  "0cbddcafa43daa9236662efb390b6d679f51d10c2e1ba55335098247cb7296d3",
     "releasedAt":  "2026-12-24",
-    "sha256":  "0fbc1aae0f339d78d52bc973d49ff41e3bd072ebf47e8ae66353b07982f30d27",
-    "versionCode":  4,
     "previous":  {
-                     "apkUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v2.2.0/FestivalCards-v2.2.0.apk",
-                     "sha256":  "51ba89033a6c820682ad87f484b5c53b3619a4cd63c4d43445f73fbf50140289",
-                     "versionCode":  3,
-                     "versionName":  "2.2.0"
+                     "exeSha256":  "",
+                     "versionName":  "3.0.0",
+                     "sha256":  "0fbc1aae0f339d78d52bc973d49ff41e3bd072ebf47e8ae66353b07982f30d27",
+                     "versionCode":  4,
+                     "exeUrl":  "",
+                     "apkUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.0.0/FestivalCards.apk"
                  },
-    "apkUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.0.0/FestivalCards.apk"
+    "notes":  "الإصدار الاحترافي v3.1.0: تطبيق سطح مكتب ويندوز FestivalCards.exe مع تحديث ذاتي، مزامنة ثنائية حقيقية بين أندرويد والسيرفر و Firebase sh7-ksa، توقيع وإصدار العقود PDF، فواتير ضريبية ZATCA PDF، رابط كشف حساب حي للمستأجر، رادار المتأخرين عن اليومية، ومخططات الأداء.",
+    "apkUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.1.0/FestivalCards.apk",
+    "sha256":  "ff59659b390c0a5db8213d9e09cf811ceb925cd3775426bd2d220a55065acdcf",
+    "versionName":  "3.1.0",
+    "versionCode":  5
 }
