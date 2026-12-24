@@ -1,18 +1,19 @@
 {
-    "exeUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.2.0/FestivalCards.exe",
-    "exeSha256":  "33c572bf4f24c53a1c750225c5b353e335f3fda49d934af7a17ea4cf56bd2ac4",
+    "versionCode":  7,
+    "versionName":  "3.3.0",
     "releasedAt":  "2026-12-24",
+    "cloudUrl":  "https://sh7-ksa.web.app",
+    "notes":  "الإصدار السحابي الكامل v3.3.0: إطلاق رابط الويب الرسمي على Firebase (https://sh7-ksa.web.app) متصل مباشرة بقاعدة بيانات Cloud Firestore الحية (sh7-ksa)، مزامنة سحابية ثنائية مباشرة من أجهزة Sunmi بدون الحاجة لسيرفر محلي، عزل تام بين معرض جدة سوبر دوم وقاعة جدة للمعارض والمؤتمرات.",
+    "apkUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.3.0/FestivalCards.apk",
+    "sha256":  "122850a1f207ae68202143547962fd1eadc99bb2beb982dd49ad798bc00f107a",
+    "exeUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.3.0/FestivalCards.exe",
+    "exeSha256":  "c333b52d889f23d655ffb7d301ca9e371aef6bb2a16b62b730affb1b57c6725c",
     "previous":  {
-                     "exeSha256":  "0cbddcafa43daa9236662efb390b6d679f51d10c2e1ba55335098247cb7296d3",
-                     "versionName":  "3.1.0",
-                     "sha256":  "ff59659b390c0a5db8213d9e09cf811ceb925cd3775426bd2d220a55065acdcf",
-                     "versionCode":  5,
-                     "exeUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.1.0/FestivalCards.exe",
-                     "apkUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.1.0/FestivalCards.apk"
-                 },
-    "notes":  "الإصدار الميداني v3.2.0 (جاهز لمعرض جدة سوبر دوم وقاعة جدة): حسابات موظفين معزولة لكل فعالية، تقرير تفصيلي يظهر كل تاريخ دفع والمبلغ المدفوع والرصيد المتبقي، قفل تعديل بيانات الفعالية من التطبيق (حصرياً من الموقع)، استرجاع شريط الأزرار السفلي المفضّل، ربط Firebase sh7-ksa + Analytics، واجتياز اختبار 30 مستخدماً متزامناً.",
-    "apkUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.2.0/FestivalCards.apk",
-    "sha256":  "1fd5792ba5713b2912dd5a05afb75e18a00637579664f874d6ef6d5c9226931a",
-    "versionName":  "3.2.0",
-    "versionCode":  6
+                     "versionCode":  6,
+                     "versionName":  "3.2.0",
+                     "apkUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.2.0/FestivalCards.apk",
+                     "sha256":  "1fd5792ba5713b2912dd5a05afb75e18a00637579664f874d6ef6d5c9226931a",
+                     "exeUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.2.0/FestivalCards.exe",
+                     "exeSha256":  "33c572bf4f24c53a1c750225c5b353e335f3fda49d934af7a17ea4cf56bd2ac4"
+                 }
 }
