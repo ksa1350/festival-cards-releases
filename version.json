@@ -1,19 +1,19 @@
 {
-    "versionCode":  10,
-    "versionName":  "3.6.0",
-    "releasedAt":  "2026-12-24",
-    "cloudUrl":  "https://sh7-ksa.web.app",
-    "notes":  "الإصدار v3.6.0: حل نهائي لإرسال تقارير PDF عبر سيرفر واتساب الشركة (192.168.0.13:3300) بمحرك PDF فائق الضغط (\u003c64KB) يتوافق مع حد السيرفر 100KB ويصل فوراً من حساب المناسبات الدولية، مزامنة لحظية للدفعات مع السحابة، وتقرير تفصيلي محسّن بالتواريخ والمبالغ.",
-    "apkUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.6.0/FestivalCards.apk",
-    "sha256":  "4183d843833cda289ed24f19c4f5a6c91d0d23fd61d2a95a5976edaaa75f99e0",
-    "exeUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.6.0/FestivalCards.exe",
-    "exeSha256":  "01523768433767fec28b39ca70d4f54db2327b799d785ccfbd194df0d91d7097",
-    "previous":  {
-                     "versionCode":  9,
-                     "versionName":  "3.5.0",
-                     "apkUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.5.0/FestivalCards.apk",
-                     "sha256":  "eb1108ef8f99ab421ffce51de6bf0f440860c199c259c79628b9505c14439b48",
-                     "exeUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.5.0/FestivalCards.exe",
-                     "exeSha256":  "e89887518edf73df33c5485158f85c833b332656485a14b5d8282583174d9a22"
-                 }
+  "versionCode": 11,
+  "versionName": "4.0.0",
+  "releasedAt": "2026-12-25",
+  "cloudUrl": "https://sh7-ksa.web.app",
+  "notes": "الإصدار المؤسسي v4.0.0: إصلاح جذري لكل أخطاء العقود والمزامنة والضريبة + خريطة قاعة 2D تفاعلية + وحدة المبيعات وعروض الأسعار PDF وحجز 48 ساعة + ورديات الكاشير والجرد الأعمى Z-Report + فوترة ZATCA TLV QR أوفلاين وتفقيط عربي وإشعارات دائنة وإقرار ضريبي + بطاقات دخول العارضين ومسح البوابات + بوابة العارض الذاتية + موافقات الإدارة وهوية المنشأة White-Label + واجهة ثنائية عربي/إنجليزي.",
+  "apkUrl": "https://github.com/ksa1350/festival-cards-releases/releases/download/v4.0.0/FestivalCards.apk",
+  "sha256": "7a2421bd72ae24229d40bc5b23e8264335022082ca62c1ccdfb614b6e962c13b",
+  "exeUrl": "https://github.com/ksa1350/festival-cards-releases/releases/download/v4.0.0/FestivalCards.exe",
+  "exeSha256": "fcc6b1ce3c4b417fe70361e01b6f655d4f93af99bbe7f8ff4878fcfcd79c9b35",
+  "previous": {
+    "versionCode": 10,
+    "versionName": "3.6.0",
+    "apkUrl": "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.6.0/FestivalCards.apk",
+    "sha256": "4183d843833cda289ed24f19c4f5a6c91d0d23fd61d2a95a5976edaaa75f99e0",
+    "exeUrl": "https://github.com/ksa1350/festival-cards-releases/releases/download/v3.6.0/FestivalCards.exe",
+    "exeSha256": "01523768433767fec28b39ca70d4f54db2327b799d785ccfbd194df0d91d7097"
+  }
 }
