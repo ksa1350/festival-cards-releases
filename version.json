@@ -1,19 +1,19 @@
-{
-  "versionCode": 14,
-  "versionName": "4.3.0",
-  "releasedAt": "2026-12-26",
-  "cloudUrl": "https://sh7-ksa.web.app",
-  "notes": "الإصدار v4.3.0: إضافة زر «تسديد دفعة جاهز» بالمبالغ الجاهزة وطرق الدفع بضغطة واحدة في كل مكان (الويب وتطبيق Sunmi) + إضافة خيار «إضافة دفعة ماضية (تاريخ سابق)» في الإعدادات لتسجيل الدفعات المنسية بتاريخها الفعلي + تحسين وتبسيط شامل لواجهة الاستخدام UI/UX (تقسيم القائمة الجانبية إلى 6 شاشات يومية وتنظيم تفاصيل المحل بـ 4 تبويبات سلسة) + جولة شرح تفاعلية تلقائية عند أول دخول لأي موظف.",
-  "apkUrl": "https://github.com/ksa1350/festival-cards-releases/releases/download/v4.3.0/FestivalCards.apk",
-  "sha256": "ab15c1ca340f83d3ffc865c8781e83e649c8d17b16213bd2d3ee6b670c843551",
-  "exeUrl": "https://github.com/ksa1350/festival-cards-releases/releases/download/v4.3.0/FestivalCards.exe",
-  "exeSha256": "7df6feb664ea8f917e7e97e3f6423cd3ef359d9fa51b034464c8d6e5b668319e",
-  "previous": {
-    "versionCode": 13,
-    "versionName": "4.2.0",
-    "apkUrl": "https://github.com/ksa1350/festival-cards-releases/releases/download/v4.2.0/FestivalCards.apk",
-    "sha256": "8ae76b78b5a3f07449c4fa8d74294020184d006ba98e0c428065a37c05fcc659",
-    "exeUrl": "https://github.com/ksa1350/festival-cards-releases/releases/download/v4.2.0/FestivalCards.exe",
-    "exeSha256": "091011d5cf6f6965e0176dce81a4226a403f3ff6b81844b2c5e1da241111f723"
-  }
+﻿{
+    "versionCode":  14,
+    "versionName":  "4.3.0",
+    "releasedAt":  "2026-12-26",
+    "cloudUrl":  "https://sh7-ksa.web.app",
+    "notes":  "ط§ظ„ط¥طµط¯ط§ط± v4.3.0: ط¥ط¶ط§ظپط© ط²ط± آ«طھط³ط¯ظٹط¯ ط¯ظپط¹ط© ط¬ط§ظ‡ط²آ» ط¨ط§ظ„ظ…ط¨ط§ظ„ط؛ ط§ظ„ط¬ط§ظ‡ط²ط© ظˆط·ط±ظ‚ ط§ظ„ط¯ظپط¹ ط¨ط¶ط؛ط·ط© ظˆط§ط­ط¯ط© ظپظٹ ظƒظ„ ظ…ظƒط§ظ† (ط§ظ„ظˆظٹط¨ ظˆطھط·ط¨ظٹظ‚ Sunmi) + ط¥ط¶ط§ظپط© ط®ظٹط§ط± آ«ط¥ط¶ط§ظپط© ط¯ظپط¹ط© ظ…ط§ط¶ظٹط© (طھط§ط±ظٹط® ط³ط§ط¨ظ‚)آ» ظپظٹ ط§ظ„ط¥ط¹ط¯ط§ط¯ط§طھ ظ„طھط³ط¬ظٹظ„ ط§ظ„ط¯ظپط¹ط§طھ ط§ظ„ظ…ظ†ط³ظٹط© ط¨طھط§ط±ظٹط®ظ‡ط§ ط§ظ„ظپط¹ظ„ظٹ + طھط­ط³ظٹظ† ظˆطھط¨ط³ظٹط· ط´ط§ظ…ظ„ ظ„ظˆط§ط¬ظ‡ط© ط§ظ„ط§ط³طھط®ط¯ط§ظ… UI/UX (طھظ‚ط³ظٹظ… ط§ظ„ظ‚ط§ط¦ظ…ط© ط§ظ„ط¬ط§ظ†ط¨ظٹط© ط¥ظ„ظ‰ 6 ط´ط§ط´ط§طھ ظٹظˆظ…ظٹط© ظˆطھظ†ط¸ظٹظ… طھظپط§طµظٹظ„ ط§ظ„ظ…ط­ظ„ ط¨ظ€ 4 طھط¨ظˆظٹط¨ط§طھ ط³ظ„ط³ط©) + ط¬ظˆظ„ط© ط´ط±ط­ طھظپط§ط¹ظ„ظٹط© طھظ„ظ‚ط§ط¦ظٹط© ط¹ظ†ط¯ ط£ظˆظ„ ط¯ط®ظˆظ„ ظ„ط£ظٹ ظ…ظˆط¸ظپ.",
+    "apkUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v4.3.0/FestivalCards.apk",
+    "sha256":  "857e2756139053a73c35189827ec80ebf5f23bd0a047d6b707d3601eb7c1b7f2",
+    "exeUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v4.3.0/FestivalCards.exe",
+    "exeSha256":  "7df6feb664ea8f917e7e97e3f6423cd3ef359d9fa51b034464c8d6e5b668319e",
+    "previous":  {
+                     "versionCode":  13,
+                     "versionName":  "4.2.0",
+                     "apkUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v4.2.0/FestivalCards.apk",
+                     "sha256":  "8ae76b78b5a3f07449c4fa8d74294020184d006ba98e0c428065a37c05fcc659",
+                     "exeUrl":  "https://github.com/ksa1350/festival-cards-releases/releases/download/v4.2.0/FestivalCards.exe",
+                     "exeSha256":  "091011d5cf6f6965e0176dce81a4226a403f3ff6b81844b2c5e1da241111f723"
+                 }
 }
