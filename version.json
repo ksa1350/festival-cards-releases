@@ -5,7 +5,7 @@
   "cloudUrl": "https://sh7-ksa.web.app",
   "notes": "الإصدار v4.3.0: إضافة زر «تسديد دفعة جاهز» بالمبالغ الجاهزة وطرق الدفع بضغطة واحدة في كل مكان (الويب وتطبيق Sunmi) + إضافة خيار «إضافة دفعة ماضية (تاريخ سابق)» في الإعدادات لتسجيل الدفعات المنسية بتاريخها الفعلي + تحسين وتبسيط شامل لواجهة الاستخدام UI/UX (تقسيم القائمة الجانبية إلى 6 شاشات يومية وتنظيم تفاصيل المحل بـ 4 تبويبات سلسة) + جولة شرح تفاعلية تلقائية عند أول دخول لأي موظف.",
   "apkUrl": "https://github.com/ksa1350/festival-cards-releases/releases/download/v4.3.0/FestivalCards.apk",
-  "sha256": "26566272468e9375a129ad8beec2735c049034973e2e10031ddb2342576bb467",
+  "sha256": "ab15c1ca340f83d3ffc865c8781e83e649c8d17b16213bd2d3ee6b670c843551",
   "exeUrl": "https://github.com/ksa1350/festival-cards-releases/releases/download/v4.3.0/FestivalCards.exe",
   "exeSha256": "7df6feb664ea8f917e7e97e3f6423cd3ef359d9fa51b034464c8d6e5b668319e",
   "previous": {
